@@ -1,15 +1,16 @@
 # 🏠 Real Estate SQL Portfolio
+## 📋 Project description
+Comprehensive analysis of property data using SQL Server
+Covers all stages of data analysis, from creating tables to the final reports
 
-## 📋 وصف المشروع
-تحليل بيانات عقارية شاملة باستخدام SQL Server
-يغطي كل مراحل تحليل البيانات من إنشاء الجداول حتى التقارير النهائية
 
-## 🛠️ الأدوات المستخدمة
+ ##🛠️ Tools used
 - SQL Server 2019
 - SQL Server Management Studio (SSMS)
 
-## 🗂️ هيكل المشروع
-```
+##
+` 🗂️ Project structure 
+``
 Real-Estate-SQL-Portfolio/
 ├── 01_Create_Tables.sql
 ├── 02_Insert_Data.sql
@@ -29,9 +30,9 @@ Projects ──Sales──── Units
              ↓
          Contracts
 ```
+## 📊 Tables
+| Table | Description
 
-## 📊 الجداول
-| الجدول | الوصف |
 |--------|-------|
 | realstate_Projects | بيانات المشاريع العقارية |
 | realstate_Units | الوحدات السكنية |
@@ -39,9 +40,11 @@ Projects ──Sales──── Units
 | realstate_Sales | عمليات البيع |
 | realstate_Contracts | العقود |
 
-## 📈 التحليلات
-- ✅ إجمالي المبيعات والإيرادات
-- ✅ أداء كل مشروع ونسبة البيع
-- ✅ تصنيف العملاء VIP/Normal/Good
-- ✅ متابعة العقود المنتهية
-- ✅ تقرير شامل للإدارة
+
+## 📈 Analytics
+- ✅ Total sales and revenue
+- ✅ Performance of each project and sales percentage
+- ✅ Customer classification: VIP/Normal/Good
+- ✅ Follow-up on expired contracts
+- ✅ Comprehensive management report
+-
